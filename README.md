@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pipeline-Active-22c55e?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="Pipeline" />
-  <img src="https://img.shields.io/badge/Updated-05.12%2019%3A20%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
+  <img src="https://img.shields.io/badge/Updated-05.12%2019%3A30%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
   <img src="https://img.shields.io/badge/Auto--Update-Every%206h-e56b73?style=flat-square" alt="Auto Update" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=f59e0b" alt="Звёзды GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=README%20views&amp;style=flat-square" alt="Просмотры README" />
@@ -27,7 +27,7 @@
 
 </div>
 
-> 🕒 Последнее обновление: **05.12.2026 19:20 MSK** · Средняя скорость: **35.5 Mbps** · Автопубликация из панели **SplateVPN**
+> 🕒 Последнее обновление: **05.12.2026 19:30 MSK** · Средняя скорость: **35.5 Mbps** · Автопубликация из панели **SplateVPN**
 
 ---
 
@@ -49,10 +49,10 @@
 ```mermaid
 xychart-beta
     title "Динамика рабочих узлов (столбцы) и средней скорости Mbps (линия)"
-    x-axis ["05.12 15:12", "05.12 15:14", "05.12 16:03", "05.12 18:30", "05.12 19:20"]
+    x-axis ["05.12 15:12", "05.12 15:14", "05.12 16:03", "05.12 18:30", "05.12 19:20", "05.12 19:30"]
     y-axis "Узлы / Mbps" 0 --> 82
-    bar [19, 32, 60, 19, 62]
-    line [28.0, 32.7, 33.7, 34.5, 35.5]
+    bar [19, 32, 60, 19, 62, 62]
+    line [28.0, 32.7, 33.7, 34.5, 35.5, 35.5]
 ```
 
 ---
