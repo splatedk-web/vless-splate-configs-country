@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pipeline-Active-22c55e?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="Pipeline" />
-  <img src="https://img.shields.io/badge/Updated-06.12%2007%3A55%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
+  <img src="https://img.shields.io/badge/Updated-06.12%2008%3A06%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
   <img src="https://img.shields.io/badge/Auto--Update-Every%206h-e56b73?style=flat-square" alt="Auto Update" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=f59e0b" alt="Звёзды GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=README%20views&amp;style=flat-square" alt="Просмотры README" />
@@ -27,7 +27,7 @@
 
 </div>
 
-> 🕒 Последнее обновление: **06.12.2026 07:55 MSK** · Средняя скорость: **37.1 Mbps** · Автопубликация из панели **SplateVPN**
+> 🕒 Последнее обновление: **06.12.2026 08:06 MSK** · Средняя скорость: **37.1 Mbps** · Автопубликация из панели **SplateVPN**
 
 ---
 
@@ -40,7 +40,7 @@
 | **`ai.txt`** | 🤖 **Для нейросетей** (проверены Gemini + ChatGPT) | **195** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt` |
 | **`whitelist.txt`** | 🛡 **Белые списки (БС)** (актуальные рабочие БС-узлы) | **39** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt` |
 | **`ru.txt`** | 🇷🇺 **Российские узлы** (выход в РФ) | **1** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt` |
-| **`ru_youtube.txt`** | ▶️ **RU + YouTube** (российские узлы с рабочим YouTube) | **0** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
+| **`ru_youtube.txt`** | ▶️ **YouTube без рекламы (RU-гео)** (серверы, где YouTube определяет РФ `gl=RU`) | **68** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
 
 ---
 
@@ -49,10 +49,10 @@
 ```mermaid
 xychart-beta
     title "Динамика рабочих узлов (столбцы) и средней скорости Mbps (линия)"
-    x-axis ["05.12 15:12", "05.12 15:14", "05.12 16:03", "05.12 18:30", "05.12 19:20", "05.12 19:30", "06.12 01:37", "06.12 07:55"]
+    x-axis ["05.12 15:12", "05.12 15:14", "05.12 16:03", "05.12 18:30", "05.12 19:20", "05.12 19:30", "06.12 01:37", "06.12 07:55", "06.12 08:06"]
     y-axis "Узлы / Mbps" 0 --> 256
-    bar [19, 32, 60, 19, 62, 62, 197, 201]
-    line [28.0, 32.7, 33.7, 34.5, 35.5, 35.5, 33.0, 37.1]
+    bar [19, 32, 60, 19, 62, 62, 197, 201, 201]
+    line [28.0, 32.7, 33.7, 34.5, 35.5, 35.5, 33.0, 37.1, 37.1]
 ```
 
 ---
