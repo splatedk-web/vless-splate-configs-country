@@ -3,5 +3,6 @@
 #profile-update-interval: 6
 #profile-web-page-url: https://splatevpn.wtpn.pro/
 #support-url: https://t.me/splatevpn
-vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:8444?type=xhttp&security=tls&fp=firefox&sni=ru-25-lz4j.new-wave-split.site&path=/xh&host=ru-25-lz4j.new-wave-split.site&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%201746ms%20%7C%2050.8%20Mbps
-vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?flow=xtls-rprx-vision&security=reality&sni=ru-25-lz4j.new-wave-split.site&fp=firefox&pbk=0vdASWO6jZGhayrvHXRGCyNr8PXRtGbhwSfJz335NWo&sid=6bc14371c844a5d7&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%201756ms%20%7C%2047.8%20Mbps
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@188.225.38.99:443?flow=xtls-rprx-vision&security=reality&sni=arias-nobs.physics.rest&fp=firefox&pbk=MxQEgK52x95dMaa2N7itFt4IaDiQZtvuCo-Cf-wrTh4&sid=ded52daa62b6e856#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20404ms%20%7C%2080.2%20Mbps
+vless://835854ab-6aa9-4f7e-8ac9-22ce704b7022@85.198.97.62:444?security=reality&sni=ads.x5.ru&fp=firefox&pbk=0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M&sid=a1b2c3d4&type=xhttp&path=%2Fgrpc&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20428ms%20%7C%2065.3%20Mbps
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%201588ms%20%7C%204.5%20Mbps
