@@ -3,4 +3,4 @@
 #profile-update-interval: 6
 #profile-web-page-url: https://splatevpn.wtpn.pro/
 #support-url: https://t.me/splatevpn
-vless://835854ab-6aa9-4f7e-8ac9-22ce704b7022@85.198.97.62:444?type=xhttp&security=reality&fp=firefox&pbk=0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M&sid=a1b2c3d4&sni=ads.x5.ru&path=%2Fgrpc&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20380ms%20%7C%2096.3%20Mbps
+vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@85.198.99.24:8444?flow=xtls-rprx-vision&security=reality&sni=sru2.hat.onl&fp=firefox&pbk=7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0&sid=31aed963a07b895b#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20591ms%20%7C%2093.0%20Mbps
