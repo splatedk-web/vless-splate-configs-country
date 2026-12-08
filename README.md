@@ -12,22 +12,22 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pipeline-Active-22c55e?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="Pipeline" />
-  <img src="https://img.shields.io/badge/Updated-08.12%2004%3A45%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
+  <img src="https://img.shields.io/badge/Updated-08.12%2011%3A13%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
   <img src="https://img.shields.io/badge/Auto--Update-Every%206h-e56b73?style=flat-square" alt="Auto Update" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=f59e0b" alt="Звёзды GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=README%20views&amp;style=flat-square" alt="Просмотры README" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Nodes-325-34d399?style=flat-square" alt="Total Nodes" />
-  <img src="https://img.shields.io/badge/Avg%20Speed-45.1%20Mbps-f97316?style=flat-square" alt="Avg Speed" />
-  <img src="https://img.shields.io/badge/AI%20(Gemini%20%2B%20ChatGPT)-313-a78bfa?style=flat-square" alt="AI Ready" />
-  <img src="https://img.shields.io/badge/Whitelist%20(БС)-77-38bdf8?style=flat-square" alt="Whitelist" />
+  <img src="https://img.shields.io/badge/Total%20Nodes-210-34d399?style=flat-square" alt="Total Nodes" />
+  <img src="https://img.shields.io/badge/Avg%20Speed-37.1%20Mbps-f97316?style=flat-square" alt="Avg Speed" />
+  <img src="https://img.shields.io/badge/AI%20(Gemini%20%2B%20ChatGPT)-192-a78bfa?style=flat-square" alt="AI Ready" />
+  <img src="https://img.shields.io/badge/Whitelist%20(БС)-64-38bdf8?style=flat-square" alt="Whitelist" />
 </p>
 
 </div>
 
-> 🕒 Последнее обновление: **08.12.2026 04:45 MSK** · Средняя скорость: **45.1 Mbps** · Автопубликация из панели **SplateVPN**
+> 🕒 Последнее обновление: **08.12.2026 11:13 MSK** · Средняя скорость: **37.1 Mbps** · Автопубликация из панели **SplateVPN**
 
 ---
 
@@ -35,12 +35,12 @@
 
 | Файл | Назначение | Узлов | Прямая ссылка (Raw) |
 | :--- | :--- | :---: | :--- |
-| **`vless.txt`** | 🌐 **Общий пул** (все проверенные протоколы) | **325** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt` |
-| **`only_vless.txt`** | ⚡ **Только VLESS** (без солянки VMess/SS/Trojan) | **312** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt` |
-| **`ai.txt`** | 🤖 **Для нейросетей** (проверены Gemini + ChatGPT) | **313** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt` |
-| **`whitelist.txt`** | 🛡 **Белые списки (БС)** (актуальные рабочие БС-узлы) | **77** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt` |
-| **`ru.txt`** | 🇷🇺 **Российские узлы** (выход в РФ) | **3** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt` |
-| **`ru_youtube.txt`** | ▶️ **YouTube без рекламы (RU-гео)** (серверы, где YouTube определяет РФ `gl=RU`) | **196** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
+| **`vless.txt`** | 🌐 **Общий пул** (все проверенные протоколы) | **210** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt` |
+| **`only_vless.txt`** | ⚡ **Только VLESS** (без солянки VMess/SS/Trojan) | **186** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt` |
+| **`ai.txt`** | 🤖 **Для нейросетей** (проверены Gemini + ChatGPT) | **192** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt` |
+| **`whitelist.txt`** | 🛡 **Белые списки (БС)** (актуальные рабочие БС-узлы) | **64** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt` |
+| **`ru.txt`** | 🇷🇺 **Российские узлы** (выход в РФ) | **5** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt` |
+| **`ru_youtube.txt`** | ▶️ **YouTube без рекламы (RU-гео)** (серверы, где YouTube определяет РФ `gl=RU`) | **107** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
 
 ---
 
@@ -49,10 +49,10 @@
 ```mermaid
 xychart-beta
     title "Динамика рабочих узлов (столбцы) и средней скорости Mbps (линия)"
-    x-axis ["05.12 18:30", "05.12 19:20", "05.12 19:30", "06.12 01:37", "06.12 07:55", "06.12 08:06", "06.12 14:26", "06.12 20:47", "07.12 03:14", "07.12 09:39", "07.12 13:51", "07.12 16:11", "07.12 22:24", "08.12 04:45"]
+    x-axis ["05.12 19:20", "05.12 19:30", "06.12 01:37", "06.12 07:55", "06.12 08:06", "06.12 14:26", "06.12 20:47", "07.12 03:14", "07.12 09:39", "07.12 13:51", "07.12 16:11", "07.12 22:24", "08.12 04:45", "08.12 11:13"]
     y-axis "Узлы / Mbps" 0 --> 607
-    bar [19, 62, 62, 197, 201, 201, 87, 141, 482, 324, 324, 189, 137, 325]
-    line [34.5, 35.5, 35.5, 33.0, 37.1, 37.1, 35.5, 34.6, 43.9, 39.6, 39.6, 32.7, 37.3, 45.1]
+    bar [62, 62, 197, 201, 201, 87, 141, 482, 324, 324, 189, 137, 325, 210]
+    line [35.5, 35.5, 33.0, 37.1, 37.1, 35.5, 34.6, 43.9, 39.6, 39.6, 32.7, 37.3, 45.1, 37.1]
 ```
 
 ---
@@ -61,17 +61,17 @@ xychart-beta
 
 | # | Страна | Протокол | Пинг | Скорость | Доступ |
 | :-: | :--- | :---: | :---: | :---: | :--- |
-| 1 | 🇳🇱 Нидерланды | `VLESS` | `393 ms` | **103.8 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
-| 2 | 🇩🇪 Германия | `VLESS` | `426 ms` | **97.3 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
-| 3 | 🇩🇪 Германия | `VLESS` | `378 ms` | **94.1 Mbps** | 🤖 AI 🛡 БС |
-| 4 | 🇩🇪 Германия | `VLESS` | `382 ms` | **94.1 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
-| 5 | 🇩🇪 Германия | `VLESS` | `370 ms` | **93.6 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
+| 1 | 🇳🇱 Нидерланды | `VLESS` | `566 ms` | **94.6 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
+| 2 | 🇳🇱 Нидерланды | `VLESS` | `605 ms` | **93.8 Mbps** | 🤖 AI 🛡 БС |
+| 3 | 🇷🇺 Россия | `VLESS` | `380 ms` | **87.5 Mbps** | 🛡 БС |
+| 4 | 🇫🇷 Франция | `VLESS` | `689 ms` | **85.0 Mbps** | 🤖 AI ▶️ YT |
+| 5 | 🇳🇱 Нидерланды | `VLESS` | `1284 ms` | **81.5 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
 
 ---
 
 ## 🌍 Распределение по странам
 
-**🇩🇪 Германия** `49` · **🇳🇱 Нидерланды** `35` · **🇵🇱 Польша** `25` · **🇺🇸 США** `21` · **🇫🇮 Финляндия** `20` · **🇪🇪 Эстония** `16` · **🇬🇧 Великобритания** `14` · **🇸🇪 Швеция** `13` · **🇫🇷 Франция** `13` · **🇷🇴 Румыния** `11` · **🇰🇿 Казахстан** `7` · **🇸🇬 Сингапур** `7`
+**🇩🇪 Германия** `38` · **🇵🇱 Польша** `22` · **🇳🇱 Нидерланды** `21` · **🇫🇮 Финляндия** `16` · **🇸🇪 Швеция** `15` · **🇫🇷 Франция** `14` · **🇺🇸 США** `14` · **🇰🇿 Казахстан** `12` · **🇪🇪 Эстония** `9` · **🇱🇻 Латвия** `9` · **🇷🇴 Румыния** `9` · **🇷🇺 Россия** `5`
 
 ---
 
