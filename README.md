@@ -12,22 +12,22 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pipeline-Active-22c55e?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="Pipeline" />
-  <img src="https://img.shields.io/badge/Updated-10.12%2011%3A04%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
-  <img src="https://img.shields.io/badge/Auto--Update-Every%206h-e56b73?style=flat-square" alt="Auto Update" />
+  <img src="https://img.shields.io/badge/Updated-10.12%2011%3A58%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
+  <img src="https://img.shields.io/badge/Auto--Update-Every%203h-e56b73?style=flat-square" alt="Auto Update" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=f59e0b" alt="Звёзды GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=README%20views&amp;style=flat-square" alt="Просмотры README" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Nodes-130-34d399?style=flat-square" alt="Total Nodes" />
-  <img src="https://img.shields.io/badge/Avg%20Speed-32.4%20Mbps-f97316?style=flat-square" alt="Avg Speed" />
-  <img src="https://img.shields.io/badge/AI%20(Gemini%20%2B%20ChatGPT)-110-a78bfa?style=flat-square" alt="AI Ready" />
-  <img src="https://img.shields.io/badge/Whitelist%20(БС)-54-38bdf8?style=flat-square" alt="Whitelist" />
+  <img src="https://img.shields.io/badge/Total%20Nodes-124-34d399?style=flat-square" alt="Total Nodes" />
+  <img src="https://img.shields.io/badge/Avg%20Speed-35.7%20Mbps-f97316?style=flat-square" alt="Avg Speed" />
+  <img src="https://img.shields.io/badge/AI%20(Gemini%20%2B%20ChatGPT)-98-a78bfa?style=flat-square" alt="AI Ready" />
+  <img src="https://img.shields.io/badge/Whitelist%20(БС)-41-38bdf8?style=flat-square" alt="Whitelist" />
 </p>
 
 </div>
 
-> 🕒 Последнее обновление: **10.12.2026 11:04 MSK** · Средняя скорость: **32.4 Mbps** · Автопубликация из панели **SplateVPN**
+> 🕒 Последнее обновление: **10.12.2026 11:58 MSK** · Средняя скорость: **35.7 Mbps** · Автопубликация из панели **SplateVPN**
 
 ---
 
@@ -35,12 +35,12 @@
 
 | Файл | Назначение | Узлов | Прямая ссылка (Raw) |
 | :--- | :--- | :---: | :--- |
-| **`vless.txt`** | 🌐 **Общий пул** (все проверенные протоколы) | **130** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt` |
-| **`only_vless.txt`** | ⚡ **Только VLESS** (без солянки VMess/SS/Trojan) | **118** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt` |
-| **`ai.txt`** | 🤖 **Для нейросетей** (проверены Gemini + ChatGPT) | **110** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt` |
-| **`whitelist.txt`** | 🛡 **Белые списки (БС)** (актуальные рабочие БС-узлы) | **54** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt` |
-| **`ru.txt`** | 🇷🇺 **Российские узлы** (выход в РФ) | **1** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt` |
-| **`ru_youtube.txt`** | ▶️ **YouTube без рекламы (RU-гео)** (серверы, где YouTube определяет РФ `gl=RU`) | **75** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
+| **`vless.txt`** | 🌐 **Общий пул** (все проверенные протоколы) | **124** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt` |
+| **`only_vless.txt`** | ⚡ **Только VLESS** (без солянки VMess/SS/Trojan) | **108** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/only_vless.txt` |
+| **`ai.txt`** | 🤖 **Для нейросетей** (проверены Gemini + ChatGPT) | **98** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ai.txt` |
+| **`whitelist.txt`** | 🛡 **Белые списки (БС)** (актуальные рабочие БС-узлы) | **41** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt` |
+| **`ru.txt`** | 🇷🇺 **Российские узлы** (выход в РФ) | **4** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru.txt` |
+| **`ru_youtube.txt`** | ▶️ **YouTube без рекламы (RU-гео)** (серверы, где YouTube определяет РФ `gl=RU`) | **63** | `https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/ru_youtube.txt` |
 
 ---
 
@@ -49,10 +49,10 @@
 ```mermaid
 xychart-beta
     title "Динамика рабочих узлов (столбцы) и средней скорости Mbps (линия)"
-    x-axis ["07.12 09:39", "07.12 13:51", "07.12 16:11", "07.12 22:24", "08.12 04:45", "08.12 11:13", "08.12 17:27", "08.12 23:36", "09.12 05:51", "09.12 12:15", "09.12 18:33", "10.12 00:48", "10.12 07:31", "10.12 11:04"]
+    x-axis ["07.12 13:51", "07.12 16:11", "07.12 22:24", "08.12 04:45", "08.12 11:13", "08.12 17:27", "08.12 23:36", "09.12 05:51", "09.12 12:15", "09.12 18:33", "10.12 00:48", "10.12 07:31", "10.12 11:04", "10.12 11:58"]
     y-axis "Узлы / Mbps" 0 --> 411
-    bar [324, 324, 189, 137, 325, 210, 43, 55, 150, 163, 179, 164, 239, 130]
-    line [39.6, 39.6, 32.7, 37.3, 45.1, 37.1, 42.1, 39.0, 41.3, 35.4, 30.4, 38.5, 44.4, 32.4]
+    bar [324, 189, 137, 325, 210, 43, 55, 150, 163, 179, 164, 239, 130, 124]
+    line [39.6, 32.7, 37.3, 45.1, 37.1, 42.1, 39.0, 41.3, 35.4, 30.4, 38.5, 44.4, 32.4, 35.7]
 ```
 
 ---
@@ -61,17 +61,17 @@ xychart-beta
 
 | # | Страна | Протокол | Пинг | Скорость | Доступ |
 | :-: | :--- | :---: | :---: | :---: | :--- |
-| 1 | 🇫🇮 Финляндия | `VLESS` | `558 ms` | **94.5 Mbps** | 🤖 AI 🛡 БС |
-| 2 | 🇩🇪 Германия | `VLESS` | `610 ms` | **91.2 Mbps** | 🛡 БС |
-| 3 | 🇩🇪 Германия | `VLESS` | `694 ms` | **91.1 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
-| 4 | 🇩🇪 Германия | `VLESS` | `555 ms` | **90.5 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
-| 5 | 🇮🇪 Ирландия | `VLESS` | `523 ms` | **89.5 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
+| 1 | 🇭🇰 Гонконг | `VLESS` | `661 ms` | **95.3 Mbps** | ▶️ YT 🛡 БС |
+| 2 | 🇷🇺 Россия | `VLESS` | `889 ms` | **95.3 Mbps** | 🛡 БС |
+| 3 | 🇫🇮 Финляндия | `VLESS` | `652 ms` | **91.9 Mbps** | — |
+| 4 | 🇦🇪 ОАЭ | `VLESS` | `1383 ms` | **89.1 Mbps** | 🤖 AI ▶️ YT 🛡 БС |
+| 5 | 🇳🇱 Нидерланды | `VLESS` | `1041 ms` | **88.2 Mbps** | ▶️ YT 🛡 БС |
 
 ---
 
 ## 🌍 Распределение по странам
 
-**🇩🇪 Германия** `32` · **🇳🇱 Нидерланды** `28` · **🇵🇱 Польша** `17` · **🇺🇸 США** `11` · **🇬🇧 Великобритания** `8` · **🇫🇮 Финляндия** `7` · **🇪🇪 Эстония** `3` · **🇯🇵 Япония** `2` · **🇪🇸 Испания** `2` · **🇫🇷 Франция** `2` · **🇸🇪 Швеция** `2` · **🇧🇬 Болгария** `2`
+**🇩🇪 Германия** `44` · **🇳🇱 Нидерланды** `17` · **🇵🇱 Польша** `13` · **🇫🇮 Финляндия** `10` · **🇺🇸 США** `8` · **🇫🇷 Франция** `4` · **🇬🇧 Великобритания** `4` · **🇷🇺 Россия** `4` · **🇪🇪 Эстония** `3` · **🇸🇪 Швеция** `3` · **🇷🇴 Румыния** `2` · **🌐 XX** `2`
 
 ---
 
@@ -79,7 +79,7 @@ xychart-beta
 
 1. Скопируйте нужную **Raw-ссылку** из таблицы выше.
 2. Откройте **Happ, Karing, INCY, SplateVPN, v2rayNG, Hiddify** или другой клиент с поддержкой **VLESS / Reality / XHTTP**.
-3. Добавьте подписку через пункт импорта по URL и включите автообновление раз в **6 ч**.
+3. Добавьте подписку через пункт импорта по URL и включите автообновление раз в **3 ч**.
 4. Обновите подписку, запустите проверку доступности серверов и подключитесь.
 
 В названиях `XX` означает, что страна не определена. Доступность и скорость зависят от провайдера, региона и текущей нагрузки.
@@ -109,8 +109,8 @@ xychart-beta
 
 ## English
 
-**Splate VPN** provides public auto-checked VLESS, Reality, XHTTP, Shadowsocks, VMess, Trojan, and Hysteria2 subscriptions for Happ, Karing, INCY, SplateVPN, and other compatible clients. Servers are tested from Siberia, Russia with latency, speedtest, AI (Gemini + ChatGPT), and YouTube checks. Import any raw subscription URL from the table above into your client and enable auto-refresh every 6h.
+**Splate VPN** provides public auto-checked VLESS, Reality, XHTTP, Shadowsocks, VMess, Trojan, and Hysteria2 subscriptions for Happ, Karing, INCY, SplateVPN, and other compatible clients. Servers are tested from Siberia, Russia with latency, speedtest, AI (Gemini + ChatGPT), and YouTube checks. Import any raw subscription URL from the table above into your client and enable auto-refresh every 3h.
 
 <div align="center">
-<sub>Автоматическая публикация из панели <b>SplateVPN</b> · Обновление каждые 6 ч</sub>
+<sub>Автоматическая публикация из панели <b>SplateVPN</b> · Обновление каждые 3 ч</sub>
 </div>
