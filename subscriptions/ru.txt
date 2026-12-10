@@ -1,9 +1,6 @@
 #profile-title: base64:U3BsYXRlIFZQTiDCtyDQoNC+0YHRgdC40Y8gKFJVKQ==
 #announce: base64:0J/RgNC+0LLQtdGA0LXQvdC90YvQtSDRgdC10YDQstC10YDRiyDRgSDRgNC+0YHRgdC40LnRgdC60LjQvCDQstGL0YXQvtC00L3Ri9C8IElQLg==
 #profile-update-interval: 6
-#profile-web-page-url: https://splatevpn.wtpn.pro/
+#profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?type=ws&path=%252F&host=v7-e4v.pages.dev&security=tls&sni=v7-e4v.pages.dev#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20642ms%20%7C%2025.9%20Mbps
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?sni=v7-e4v.pages.dev&type=ws&host=v7-e4v.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20760ms%20%7C%2022.6%20Mbps
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?host=v7-e4v.pages.dev&path=%2Ffp%3Dchromefp%3Dchrome&security=tls&sni=v7-e4v.pages.dev&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20773ms%20%7C%2022.7%20Mbps
-vless://1cecf7cb-8422-416a-b66c-09412d3569ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20889ms%20%7C%2095.3%20Mbps
+vless://1cecf7cb-8422-416a-b66c-09412d3569ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20597ms%20%7C%2079.4%20Mbps
