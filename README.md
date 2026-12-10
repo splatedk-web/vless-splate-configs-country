@@ -5,14 +5,14 @@
 Публичные VPN-подписки с конфигурациями **VLESS / Reality / XHTTP / Shadowsocks / VMess / Trojan / Hysteria2** для **Happ, Karing, INCY, SplateVPN** и других клиентов. Серверы проверяются из **Сибири, РФ** с реальным замером пинга, скорости (**Speedtest**), доступа к **нейросетям (Gemini + ChatGPT)** и **YouTube**.
 
 <p align="center">
-  <a href="https://splatevpn.wtpn.pro/"><img src="https://img.shields.io/badge/Сайт-303545?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Сайт" /></a>
+  <a href="https://spl-project.cyou/"><img src="https://img.shields.io/badge/Сайт-303545?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Сайт" /></a>
   <a href="https://t.me/splatevpn"><img src="https://img.shields.io/badge/Telegram-2AABEE?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
   <a href="https://www.donationalerts.com/r/danieldkgt"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-D65C78?style=for-the-badge" alt="Поддержать проект" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pipeline-Active-22c55e?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="Pipeline" />
-  <img src="https://img.shields.io/badge/Updated-10.12%2015%3A21%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
+  <img src="https://img.shields.io/badge/Updated-10.12%2017%3A27%20MSK-0ea5e9?style=flat-square&amp;logo=clockify&amp;logoColor=white" alt="Updated" />
   <img src="https://img.shields.io/badge/Auto--Update-Every%203h-e56b73?style=flat-square" alt="Auto Update" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=f59e0b" alt="Звёзды GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=README%20views&amp;style=flat-square" alt="Просмотры README" />
@@ -27,7 +27,7 @@
 
 </div>
 
-> 🕒 Последнее обновление: **10.12.2026 15:21 MSK** · Средняя скорость: **28.7 Mbps** · Автопубликация из панели **SplateVPN**
+> 🕒 Последнее обновление: **10.12.2026 17:27 MSK** · Средняя скорость: **28.7 Mbps** · Автопубликация из панели **SplateVPN**
 
 ---
 
@@ -49,10 +49,10 @@
 ```mermaid
 xychart-beta
     title "Динамика рабочих узлов (столбцы) и средней скорости Mbps (линия)"
-    x-axis ["07.12 16:11", "07.12 22:24", "08.12 04:45", "08.12 11:13", "08.12 17:27", "08.12 23:36", "09.12 05:51", "09.12 12:15", "09.12 18:33", "10.12 00:48", "10.12 07:31", "10.12 11:04", "10.12 11:58", "10.12 15:21"]
+    x-axis ["07.12 22:24", "08.12 04:45", "08.12 11:13", "08.12 17:27", "08.12 23:36", "09.12 05:51", "09.12 12:15", "09.12 18:33", "10.12 00:48", "10.12 07:31", "10.12 11:04", "10.12 11:58", "10.12 15:21", "10.12 17:27"]
     y-axis "Узлы / Mbps" 0 --> 411
-    bar [189, 137, 325, 210, 43, 55, 150, 163, 179, 164, 239, 130, 124, 78]
-    line [32.7, 37.3, 45.1, 37.1, 42.1, 39.0, 41.3, 35.4, 30.4, 38.5, 44.4, 32.4, 35.7, 28.7]
+    bar [137, 325, 210, 43, 55, 150, 163, 179, 164, 239, 130, 124, 78, 78]
+    line [37.3, 45.1, 37.1, 42.1, 39.0, 41.3, 35.4, 30.4, 38.5, 44.4, 32.4, 35.7, 28.7, 28.7]
 ```
 
 ---
