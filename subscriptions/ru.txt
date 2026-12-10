@@ -3,4 +3,4 @@
 #profile-update-interval: 6
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://1cecf7cb-8422-416a-b66c-09412d3569ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20597ms%20%7C%2079.4%20Mbps
+vless://c930a3d1-b840-43d0-a4cd-f3ea64bfdf52@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20565ms%20%7C%2092.5%20Mbps
