@@ -1,7 +1,7 @@
 #profile-title: base64:U3BsYXRlIFZQTiDCtyDQkdC10LvRi9C1INGB0L/QuNGB0LrQuCAo0JHQoSk=
 #announce: base64:0KDQsNCx0L7Rh9C40LUg0YHQtdGA0LLQtdGA0Ysg0LjQtyDQsNC60YLRg9Cw0LvRjNC90YvRhSDQsdC10LvRi9GFINGB0L/QuNGB0LrQvtCyINC00LvRjyDQvNC+0LHQuNC70YzQvdC+0LPQviDQuNC90YLQtdGA0L3QtdGC0LAg0KDQpC4=
 #profile-update-interval: 6
-#profile-web-page-url: https://splatevpn.wtpn.pro/
+#profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
 vless://625b079b-68be-4b12-9fcc-17e6b467c261@194.156.118.102:443?flow=xtls-rprx-vision&security=reality&sni=eh.vk.ru&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&sid=eb2d4d05fe8ae476#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%235%20%7C%20307ms%20%7C%2096.6%20Mbps
 vless://57e94a20-2693-4da8-9da6-2a492ed1ee92@91.224.86.230:443?flow=xtls-rprx-vision&security=reality&sni=brru.catneuro.su&fp=firefox&pbk=gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI&sid=23fe9e1e312e4a1e#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%7C%20338ms%20%7C%2074.3%20Mbps
