@@ -3,4 +3,7 @@
 #profile-update-interval: 6
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://837ed6e3-e711-0001-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20785ms%20%7C%2041.0%20Mbps
+vless://57c2d867-c85c-4d87-a50f-442d19afd9ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20534ms%20%7C%2086.7%20Mbps
+vless://837ed6e3-e711-47aa-b141-26d629470ead@185.230.53.103:443?security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=ru1.venturavpn.club&path=%2Fo3fj2wveu6gvqb6c&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20766ms%20%7C%2097.6%20Mbps
+vless://837ed6e3-e711-0001-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20808ms%20%7C%2070.3%20Mbps
+hysteria2://a9EJr2RLxId_Pw5RLY17IZmz@185.230.53.103:443?sni=ru1.venturavpn.club&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20841ms%20%7C%2047.6%20Mbps
