@@ -1,9 +1,10 @@
 #profile-title: base64:U3BsYXRlIFZQTiDCtyDQoNC+0YHRgdC40Y8gKFJVKQ==
 #announce: base64:0J/RgNC+0LLQtdGA0LXQvdC90YvQtSDRgdC10YDQstC10YDRiyDRgSDRgNC+0YHRgdC40LnRgdC60LjQvCDQstGL0YXQvtC00L3Ri9C8IElQLg==
-#profile-update-interval: 6
+#profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://57c2d867-c85c-4d87-a50f-442d19afd9ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20534ms%20%7C%2086.7%20Mbps
-vless://837ed6e3-e711-47aa-b141-26d629470ead@185.230.53.103:443?security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=ru1.venturavpn.club&path=%2Fo3fj2wveu6gvqb6c&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20766ms%20%7C%2097.6%20Mbps
-vless://837ed6e3-e711-0001-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20808ms%20%7C%2070.3%20Mbps
-hysteria2://a9EJr2RLxId_Pw5RLY17IZmz@185.230.53.103:443?sni=ru1.venturavpn.club&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20841ms%20%7C%2047.6%20Mbps
+vless://57c2d867-c85c-4d87-a50f-442d19afd9ec@87.242.94.131:443?security=tls&sni=www.teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&host=teplomontag.xyz&path=%2Fcheckout%2Fstep%2FmO68knIaNX70#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20546ms%20%7C%2092.8%20Mbps
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?sni=v7-e4v.pages.dev&type=ws&host=v7-e4v.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20636ms%20%7C%2024.4%20Mbps
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?host=v7-e4v.pages.dev&path=%2Ffp%3Dchromefp%3Dchrome&security=tls&sni=v7-e4v.pages.dev&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20659ms%20%7C%2022.1%20Mbps
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?headerType=none&host=v7-e4v.pages.dev&path=%2F&security=tls&sni=v7-e4v.pages.dev&type=ws&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20859ms%20%7C%2025.3%20Mbps
+vless://837ed6e3-e711-0001-b141-26d629470ead@185.230.53.103:443?flow=xtls-rprx-vision&security=tls&sni=ru1.venturavpn.club&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%235%20%7C%201817ms%20%7C%208.5%20Mbps
