@@ -3,4 +3,5 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://c12e8e70-410d-4fb5-9409-b0068b8999f4@vkmos.juk.su:443?encryption=none&type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20572ms%20%7C%2059.0%20Mbps
+vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@45.151.30.250:443?flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%201300ms%20%7C%2081.0%20Mbps
+vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@45.132.178.181:443?flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%201632ms%20%7C%2087.8%20Mbps
