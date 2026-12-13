@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Обновлено-13.12%2010%3A44%20MSK-111827?style=flat-square" alt="Обновлено" />
+  <img src="https://img.shields.io/badge/Обновлено-13.12%2010%3A48%20MSK-111827?style=flat-square" alt="Обновлено" />
   <img src="https://img.shields.io/badge/Узлов-141-15803d?style=flat-square" alt="Узлы" />
   <img src="https://img.shields.io/badge/Средняя%20скорость-36.1%20Mbps-1d4ed8?style=flat-square" alt="Скорость" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=d97706" alt="Stars" /></a>
@@ -37,7 +37,7 @@
 > [!TIP]
 > **Как скопировать ссылку с телефона:** нажмите на иконку копирования в правом верхнем углу серого блока со ссылкой ниже — выделять текст пальцем не нужно. Если `raw.githubusercontent.com` не грузится у вашего оператора, используйте кнопку **«Зеркало CDN»** под ссылкой.
 
-<details>
+<details open>
 <summary><b>Инструкция для новичков: как подключить за 1 минуту</b></summary>
 
 <br/>
@@ -141,7 +141,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 
 ---
 
-<details>
+<details open>
 <summary><b>QR-коды всех подписок</b> (удобно сканировать камерой с другого экрана)</summary>
 <br/>
 <table>
@@ -150,7 +150,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 </table>
 </details>
 
-<details>
+<details open>
 <summary><b>Статистика: Топ-5 быстрых серверов, страны и график истории</b></summary>
 
 <br/>
@@ -168,7 +168,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ```mermaid
 xychart-beta
     title "Узлы (столбцы) и средняя скорость Mbps (линия)"
-    x-axis ["11:51", "15:08", "18:22", "21:39", "00:55", "04:17", "08:08", "10:44"]
+    x-axis ["11:51", "15:08", "18:22", "21:39", "00:55", "04:17", "08:08", "10:48"]
     y-axis "Узлы / Mbps" 0 --> 181
     bar [77, 61, 42, 50, 90, 134, 141, 141]
     line [37.1, 30.3, 34.2, 36.1, 42.4, 36.9, 36.1, 36.1]
@@ -176,7 +176,7 @@ xychart-beta
 
 </details>
 
-<details>
+<details open>
 <summary><b>Star History</b></summary>
 <br/>
 <a href="https://star-history.com/#splatedk-web/vless-splate-configs-country&Date">
@@ -190,7 +190,7 @@ xychart-beta
 
 ---
 
-**Обновлено:** `13.12.2026 10:44 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
+**Обновлено:** `13.12.2026 10:48 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
 
 <sub>В названиях `XX` означает, что страна не определилась. Доступность и скорость зависят от оператора и нагрузки.</sub>
 
