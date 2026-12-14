@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Обновлено-14.12%2018%3A38%20MSK-111827?style=flat-square" alt="Обновлено" />
+  <img src="https://img.shields.io/badge/Обновлено-14.12%2020%3A34%20MSK-111827?style=flat-square" alt="Обновлено" />
   <img src="https://img.shields.io/badge/Узлов-37-15803d?style=flat-square" alt="Узлы" />
   <img src="https://img.shields.io/badge/Средняя%20скорость-23.7%20Mbps-1d4ed8?style=flat-square" alt="Скорость" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=d97706" alt="Stars" /></a>
@@ -30,7 +30,7 @@
 | [Только VLESS](#sub-vless) | Если нужен чистый VLESS | **20** |
 | [Нейросети (Gemini / ChatGPT)](#sub-ai) | Для Gemini, ChatGPT и AI-сервисов | **34** |
 | [YouTube без рекламы](#sub-yt) | Для YouTube без рекламы | **13** |
-| [Белые списки (БС)](#sub-wl) | Для мобильной сети с БС | **4** |
+| [Белые списки (БС)](#sub-wl) | Для мобильной сети с БС | **170** |
 | [Российские узлы](#sub-ru) | Для российских сервисов из-за рубежа | **0** |
 | [Clash / Mihomo / Karing](#sub-clash) | Для Clash Verge, Mihomo, Karing | **37** |
 
@@ -105,9 +105,9 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-wl"></a>
-### Белые списки (БС) &nbsp; <img src="https://img.shields.io/badge/4%20узлов-1f2937?style=flat-square" alt="4" />
+### Белые списки (БС) &nbsp; <img src="https://img.shields.io/badge/170%20узлов-1f2937?style=flat-square" alt="170" />
 
-Живые серверы из актуальных белых списков под мобильный интернет РФ.
+Серверы из актуальных белых списков под мобильный интернет РФ. Часть проверена полностью, часть — только по TCP (с домашней сети такие часто молчат, а с мобильной работают; у них в названии `TCP`).
 
 ```text
 https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/whitelist.txt
@@ -168,10 +168,10 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ```mermaid
 xychart-beta
     title "Узлы (столбцы) и средняя скорость Mbps (линия)"
-    x-axis ["18:16", "21:32", "00:54", "04:21", "08:19", "11:51", "15:17", "18:38"]
+    x-axis ["21:32", "00:54", "04:21", "08:19", "11:51", "15:17", "18:38", "20:34"]
     y-axis "Узлы / Mbps" 0 --> 210
-    bar [34, 19, 109, 150, 164, 79, 79, 37]
-    line [15.5, 26.7, 36.9, 43.5, 36.7, 32.7, 30.0, 23.7]
+    bar [19, 109, 150, 164, 79, 79, 37, 37]
+    line [26.7, 36.9, 43.5, 36.7, 32.7, 30.0, 23.7, 23.7]
 ```
 
 </details>
@@ -190,7 +190,7 @@ xychart-beta
 
 ---
 
-**Обновлено:** `14.12.2026 18:38 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
+**Обновлено:** `14.12.2026 20:34 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
 
 <sub>В названиях `XX` означает, что страна не определилась. Доступность и скорость зависят от оператора и нагрузки.</sub>
 
