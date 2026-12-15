@@ -3,6 +3,5 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://c42a21b6-15d1-4236-ad5e-1f9bb43cdfd4@168.113.141.114:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=ru3.greenzone12.com&fp=firefox&pbk=trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI&sid=8718c58d3d51db59&spx=%2Fv%2F7zo2f7zsdqolu#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20140ms%20%7C%2067.9%20Mbps
-vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@31.58.212.162:443?flow=xtls-rprx-vision&security=reality&sni=eng.milas.top&fp=firefox&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&sid=4fa44664f6a566d3#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20147ms%20%7C%2050.6%20Mbps
-vless://9f297484-8d2d-4c20-a57b-7c86926cd6bd@185.86.145.55:7450?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=om-wv40q626f8mwrjtEjm8QXockSuWa5E-nOC0uqwys&security=reality&sid=273d1614ed28a3b5&sni=r24m.static-s3.org&spx=%2F&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20161ms%20%7C%2013.7%20Mbps
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@176.108.245.71:443?flow=xtls-rprx-vision&security=reality&sni=sbmicro731.alexdjane.am&fp=firefox&pbk=GDnuYv5RXVsS0JDK1Ur9xO4ZxwhoCGKUDuREPMYRWwc&sid=8f13dddf58af611f#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20124ms%20%7C%2089.4%20Mbps
+vless://c42a21b6-15d1-4236-ad5e-1f9bb43cdfd4@168.113.141.114:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=ru3.greenzone12.com&fp=firefox&pbk=trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI&sid=8718c58d3d51db59&spx=%2Fv%2F7zo2f7zsdqolu#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20179ms%20%7C%2065.0%20Mbps
