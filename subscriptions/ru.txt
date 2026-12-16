@@ -3,6 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@191.44.56.199:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=static.alexstrengerrrr.com&fp=firefox&pbk=OE4fyMrmMMODUVb5PBINa3y5fFMUaHdz90OSuRSkVTc&sid=2a37aadae9659c1c#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20100ms%20%7C%2078.9%20Mbps
-vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?type=xhttp&security=reality&encryption=none&sni=us1.larp.k.vu&fp=firefox&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de&spx=%2F&path=%2F7e6832bf8692178f8ac368a3&mode=auto&extra=%7B%22xmux%22%3A#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20154ms%20%7C%2068.4%20Mbps
-vless://2a99b793-172c-430e-a7b5-8712df05fd5d@151.236.114.215:8443?encryption=none&extra=null&fp=edge&mode=stream-one&path=%2F067d0a4b4e242e01cf58828e&pbk=J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs&security=reality&sid=6b2f4e6ac9b1d2f0&sni=node229.overgroup.cloud&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20157ms%20%7C%2053.7%20Mbps
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@191.44.56.199:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=static.alexstrengerrrr.com&fp=firefox&pbk=OE4fyMrmMMODUVb5PBINa3y5fFMUaHdz90OSuRSkVTc&sid=2a37aadae9659c1c#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20159ms%20%7C%202.6%20Mbps
