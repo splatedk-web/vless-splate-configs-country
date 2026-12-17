@@ -3,4 +3,5 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@191.44.56.199:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=static.alexstrengerrrr.com&fp=firefox&pbk=OE4fyMrmMMODUVb5PBINa3y5fFMUaHdz90OSuRSkVTc&sid=2a37aadae9659c1c#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20159ms%20%7C%202.6%20Mbps
+trojan://4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20127ms%20%7C%2027.8%20Mbps
+trojan://4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy@78.159.250.227:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20146ms%20%7C%2047.2%20Mbps
