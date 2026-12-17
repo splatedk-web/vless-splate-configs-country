@@ -11,9 +11,9 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Обновлено-17.12%2000%3A31%20MSK-111827?style=flat-square" alt="Обновлено" />
-  <img src="https://img.shields.io/badge/Узлов-73-15803d?style=flat-square" alt="Узлы" />
-  <img src="https://img.shields.io/badge/Средняя%20скорость-35.0%20Mbps-1d4ed8?style=flat-square" alt="Скорость" />
+  <img src="https://img.shields.io/badge/Обновлено-17.12%2004%3A17%20MSK-111827?style=flat-square" alt="Обновлено" />
+  <img src="https://img.shields.io/badge/Узлов-156-15803d?style=flat-square" alt="Узлы" />
+  <img src="https://img.shields.io/badge/Средняя%20скорость-42.4%20Mbps-1d4ed8?style=flat-square" alt="Скорость" />
   <a href="https://github.com/splatedk-web/vless-splate-configs-country/stargazers"><img src="https://img.shields.io/github/stars/splatedk-web/vless-splate-configs-country?style=flat-square&amp;color=d97706" alt="Stars" /></a>
   <img src="https://komarev.com/ghpvc/?username=vless-splate-configs-country&amp;label=views&amp;style=flat-square&amp;color=374151" alt="Просмотры" />
 </p>
@@ -26,13 +26,13 @@
 
 | Подписка | Для чего подходит | Узлов |
 | :--- | :--- | :---: |
-| [Общий пул](#sub-all) | Для обычного интернета на Wi-Fi | **73** |
-| [Только VLESS](#sub-vless) | Если нужен чистый VLESS | **55** |
-| [Нейросети (Gemini / ChatGPT)](#sub-ai) | Для Gemini, ChatGPT и AI-сервисов | **63** |
-| [YouTube без рекламы](#sub-yt) | Для YouTube без рекламы | **36** |
-| [Белые списки (БС)](#sub-wl) | Для мобильной сети с БС | **521** |
-| [Российские узлы](#sub-ru) | Для российских сервисов из-за рубежа | **0** |
-| [Clash / Mihomo / Karing](#sub-clash) | Для Clash Verge, Mihomo, Karing | **73** |
+| [Общий пул](#sub-all) | Для обычного интернета на Wi-Fi | **156** |
+| [Только VLESS](#sub-vless) | Если нужен чистый VLESS | **106** |
+| [Нейросети (Gemini / ChatGPT)](#sub-ai) | Для Gemini, ChatGPT и AI-сервисов | **146** |
+| [YouTube без рекламы](#sub-yt) | Для YouTube без рекламы | **68** |
+| [Белые списки (БС)](#sub-wl) | Для мобильной сети с БС | **534** |
+| [Российские узлы](#sub-ru) | Для российских сервисов из-за рубежа | **2** |
+| [Clash / Mihomo / Karing](#sub-clash) | Для Clash Verge, Mihomo, Karing | **156** |
 
 > [!TIP]
 > **Как скопировать ссылку с телефона:** нажмите на иконку копирования в правом верхнем углу серого блока со ссылкой ниже — выделять текст пальцем не нужно. Если `raw.githubusercontent.com` не грузится у вашего оператора, используйте кнопку **«Зеркало CDN»** под ссылкой.
@@ -57,7 +57,7 @@
 ## Ссылки подписок
 
 <a id="sub-all"></a>
-### Общий пул &nbsp; <img src="https://img.shields.io/badge/73%20узлов-1f2937?style=flat-square" alt="73" />
+### Общий пул &nbsp; <img src="https://img.shields.io/badge/156%20узлов-1f2937?style=flat-square" alt="156" />
 
 Все рабочие протоколы вместе — VLESS, Reality, Shadowsocks, VMess, Trojan, Hysteria2.
 
@@ -69,7 +69,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-vless"></a>
-### Только VLESS &nbsp; <img src="https://img.shields.io/badge/55%20узлов-1f2937?style=flat-square" alt="55" />
+### Только VLESS &nbsp; <img src="https://img.shields.io/badge/106%20узлов-1f2937?style=flat-square" alt="106" />
 
 Только VLESS без остальных протоколов — если клиент или панель не поддерживают солянку.
 
@@ -81,7 +81,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-ai"></a>
-### Нейросети (Gemini / ChatGPT) &nbsp; <img src="https://img.shields.io/badge/63%20узлов-1f2937?style=flat-square" alt="63" />
+### Нейросети (Gemini / ChatGPT) &nbsp; <img src="https://img.shields.io/badge/146%20узлов-1f2937?style=flat-square" alt="146" />
 
 Узлы без геоблока и капч. В названии каждого сервера указано, что работает (`Gemini+GPT`, `Gemini` или `GPT`).
 
@@ -93,7 +93,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-yt"></a>
-### YouTube без рекламы &nbsp; <img src="https://img.shields.io/badge/36%20узлов-1f2937?style=flat-square" alt="36" />
+### YouTube без рекламы &nbsp; <img src="https://img.shields.io/badge/68%20узлов-1f2937?style=flat-square" alt="68" />
 
 Зарубежные серверы, которые YouTube определяет как РФ (`gl=RU`) — ролики идут без рекламы.
 
@@ -105,7 +105,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-wl"></a>
-### Белые списки (БС) &nbsp; <img src="https://img.shields.io/badge/521%20узлов-1f2937?style=flat-square" alt="521" />
+### Белые списки (БС) &nbsp; <img src="https://img.shields.io/badge/534%20узлов-1f2937?style=flat-square" alt="534" />
 
 Серверы из актуальных белых списков под мобильный интернет РФ. Часть проверена полностью, часть — только по TCP (с домашней сети такие часто молчат, а с мобильной работают; у них в названии `TCP`).
 
@@ -117,7 +117,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-ru"></a>
-### Российские узлы &nbsp; <img src="https://img.shields.io/badge/0%20узлов-1f2937?style=flat-square" alt="0" />
+### Российские узлы &nbsp; <img src="https://img.shields.io/badge/2%20узлов-1f2937?style=flat-square" alt="2" />
 
 Серверы с российским выходным IP.
 
@@ -129,7 +129,7 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 ---
 
 <a id="sub-clash"></a>
-### Clash / Mihomo / Karing &nbsp; <img src="https://img.shields.io/badge/73%20узлов-1f2937?style=flat-square" alt="73" />
+### Clash / Mihomo / Karing &nbsp; <img src="https://img.shields.io/badge/156%20узлов-1f2937?style=flat-square" alt="156" />
 
 Готовый YAML-профиль с автовыбором быстрого узла (`url-test`) и правилом `RU -> DIRECT`.
 
@@ -157,21 +157,21 @@ https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs
 
 | # | Страна | Протокол | Пинг | Скорость | Возможности |
 | :-: | :--- | :---: | :---: | :---: | :--- |
-| 1 | 🇳🇱 Нидерланды | `VLESS` | `308 ms` | **113.5 Mbps** | БС |
-| 2 | 🇸🇪 Швеция | `VLESS` | `127 ms` | **99.1 Mbps** | GPT, YT без рекламы, БС |
-| 3 | 🇳🇱 Нидерланды | `VLESS` | `151 ms` | **80.8 Mbps** | YT без рекламы, БС |
-| 4 | 🇳🇱 Нидерланды | `VLESS` | `145 ms` | **79.3 Mbps** | GPT, БС |
-| 5 | 🇩🇪 Германия | `VLESS` | `151 ms` | **71.4 Mbps** | GPT, YT без рекламы, БС |
+| 1 | 🇩🇪 Германия | `VLESS` | `139 ms` | **97.2 Mbps** | GPT, YT без рекламы, БС |
+| 2 | 🇸🇪 Швеция | `VLESS` | `178 ms` | **94.9 Mbps** | GPT, YT без рекламы, БС |
+| 3 | 🇳🇱 Нидерланды | `VLESS` | `141 ms` | **91.1 Mbps** | GPT |
+| 4 | 🇳🇱 Нидерланды | `VLESS` | `138 ms` | **89.8 Mbps** | GPT, БС |
+| 5 | 🇳🇱 Нидерланды | `VLESS` | `136 ms` | **87.9 Mbps** | GPT, БС |
 
-**Распределение по странам:** 🇩🇪 Германия `27` · 🇳🇱 Нидерланды `18` · 🇵🇱 Польша `6` · 🇫🇮 Финляндия `4` · 🇺🇸 США `4` · 🇬🇧 Великобритания `3` · 🇰🇿 Казахстан `3` · 🇸🇪 Швеция `1` · 🇱🇻 Латвия `1` · 🇨🇭 Швейцария `1` · 🇸🇬 Сингапур `1` · 🇫🇷 Франция `1`
+**Распределение по странам:** 🇩🇪 Германия `45` · 🇳🇱 Нидерланды `27` · 🇺🇸 США `25` · 🇵🇱 Польша `19` · 🇫🇮 Финляндия `11` · 🇬🇧 Великобритания `5` · 🇸🇪 Швеция `3` · 🌐 XX `3` · 🇰🇿 Казахстан `3` · 🇷🇺 Россия `2` · 🇫🇷 Франция `2` · 🇪🇪 Эстония `2`
 
 ```mermaid
 xychart-beta
     title "Узлы (столбцы) и средняя скорость Mbps (линия)"
-    x-axis ["20:33", "00:18", "04:02", "08:01", "12:44", "16:39", "20:29", "00:31"]
+    x-axis ["00:18", "04:02", "08:01", "12:44", "16:39", "20:29", "00:31", "04:17"]
     y-axis "Узлы / Mbps" 0 --> 208
-    bar [64, 79, 130, 163, 126, 92, 53, 73]
-    line [30.1, 35.0, 45.0, 45.7, 37.8, 32.8, 21.1, 35.0]
+    bar [79, 130, 163, 126, 92, 53, 73, 156]
+    line [35.0, 45.0, 45.7, 37.8, 32.8, 21.1, 35.0, 42.4]
 ```
 
 </details>
@@ -190,7 +190,7 @@ xychart-beta
 
 ---
 
-**Обновлено:** `17.12.2026 00:31 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
+**Обновлено:** `17.12.2026 04:17 МСК` · [История коммитов](https://github.com/splatedk-web/vless-splate-configs-country/commits/main/subscriptions/vless.txt) · [Сообщить о проблеме](https://github.com/splatedk-web/vless-splate-configs-country/issues)
 
 <sub>В названиях `XX` означает, что страна не определилась. Доступность и скорость зависят от оператора и нагрузки.</sub>
 
