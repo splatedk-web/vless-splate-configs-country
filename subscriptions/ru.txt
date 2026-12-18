@@ -3,4 +3,5 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@186.246.28.49:3746?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=r1.vertexcdn.top&fp=edge&pbk=uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA&sid=a0dd06e4e2e56ee6#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20108ms%20%7C%2061.9%20Mbps
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@186.246.28.49:3746?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=r1.vertexcdn.top&fp=edge&pbk=uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA&sid=a0dd06e4e2e56ee6#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%2097ms%20%7C%2055.3%20Mbps
+vless://dc571cee-1dc3-48ba-8290-6a726bbdd4e1@81.94.159.238:443?flow=xtls-rprx-vision&security=reality&sni=www.avtoservisvolga.ru&fp=firefox&pbk=VOX_ZIkSU2ZJncFuhMEOn91lb8tvNCGqoTzG7gxaCmk&sid=5e231ee4878b904c#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20122ms%20%7C%2093.2%20Mbps
