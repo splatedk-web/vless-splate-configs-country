@@ -3,4 +3,6 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@186.246.28.49:3746?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA&sid=a0dd06e4e2e56ee6&sni=r1.vertexcdn.top#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%2099ms%20%7C%2059.8%20Mbps
+vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.18.35.46:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20121ms%20%7C%2023.7%20Mbps
+vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@188.114.98.0:443?security=tls&type=ws&path=%2F%3Fed%3D2560&host=fu.baiproxy.us.ci&packetEncoding=xudp&alpn=http%2F1.1&sni=fu.baiproxy.us.ci&fp=unsafe&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20403ms%20%7C%2049.8%20Mbps
+vless://7b102311-43fd-4e8f-877e-8090623c101d@www.getlucky.com:443?security=tls&type=ws&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%2B%40WangCai2&host=vp60.cc.cd&packetEncoding=xudp&sni=vp60.cc.cd&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20465ms%20%7C%2025.7%20Mbps
