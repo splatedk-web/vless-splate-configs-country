@@ -3,5 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@185.126.66.161:443?flow=xtls-rprx-vision&security=reality&sni=ru-237-g0n1.tunel-to-russia.site&fp=firefox&pbk=HY_Bv92OxkBpuZPZKm1IFLvTA1xTWFs_fHWDH0a4GwI&sid=f9933128816032b6#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20180ms%20%7C%206.2%20Mbps
-vless://9f55bff9-a22f-47b3-b278-2c1b68491237@e5bbd0t.msk7.quillpoint.pics:443?encryption=none&type=tcp&security=reality&sni=e5bbd0t.msk7.quillpoint.pics&pbk=KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0&sid=0f82658061a2bf47&fp=firefox&spx=/&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20219ms%20%7C%2027.9%20Mbps
+vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@185.126.66.161:443?flow=xtls-rprx-vision&security=reality&sni=ru-237-g0n1.tunel-to-russia.site&fp=firefox&pbk=HY_Bv92OxkBpuZPZKm1IFLvTA1xTWFs_fHWDH0a4GwI&sid=f9933128816032b6#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20318ms%20%7C%2015.3%20Mbps
