@@ -3,4 +3,8 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://38d9aa6b-3501-48d1-b9df-e5d69f8f77ca@185.231.245.143:12907?security=reality&sni=github.com&fp=firefox&pbk=j0jvQHmOBbDKYAAlFRB8qEmjzd3o_7ouFQXRmdrUSns&sid=e85f6bef#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20118ms%20%7C%2040.2%20Mbps
+vless://549273c6-4644-001f-b79e-4f52524fdbb1@5.188.159.233:443?security=reality&sni=ru.tapegrain.com&fp=firefox&pbk=Mkxs9LT0tRg208EbLXmP-_dQYlsPOgaTwZ3acwgVVWs#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20123ms%20%7C%2026.9%20Mbps
+vless://bafc5142-a35b-4517-9f4d-720de2da9f3e@31.76.230.12:8443?security=reality&sni=gw-fe72.strixedge.cc&fp=firefox&pbk=ssTK2ZGSzOApCNRmshpuOprEnZ49PEO3aEZrnFnucms&sid=a2fbd78225b1d008&type=xhttp&host=gw-fe72.strixedge.cc&path=%2Fedge%2Ffbaf5b1811e6%2F&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20123ms%20%7C%2016.6%20Mbps
+vless://f8fcdc72-6526-4f7e-8070-5ed99d1a8acb@185.233.187.193:443?flow=xtls-rprx-vision&security=reality&sni=pixlane.net&fp=qq&pbk=35-C_6algfqIX28GrG7GAW5ckA4LlMEme7JNhuABMjk&sid=b40ba0b4abc3d0cc#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20125ms%20%7C%2030.1%20Mbps
+vless://bafc5142-a35b-4517-9f4d-720de2da9f3e@2.27.54.4:8443?security=reality&sni=www.msi.com&fp=firefox&pbk=CcWjHbQWH6wtEHFJEqWcGu5iFfVFR1_2IUNstmndzlo&sid=f21f09847bc40fd9&type=xhttp&host=www.msi.com&path=%2Fapi%2Fv2%2Fsync&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20160ms%20%7C%2020.3%20Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%235%20%7C%20174ms%20%7C%2013.1%20Mbps
