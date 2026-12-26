@@ -3,6 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.251.220:9443?flow=xtls-rprx-vision&type=raw&security=reality&sni=www.io.ozone.ru&fp=chrome&pbk=im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4&spx=%2F#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%2098ms%20%7C%2081.0%20Mbps
-vless://6b2f9383-6c96-4eef-af83-76cdc2f7402e@az-ru.anti-zapret.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru.srv.anti-zapret.com&pbk=0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY&sid=17faf32cb516c9cb&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20112ms%20%7C%2080.4%20Mbps
-vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@ru4.fghy27.top:443?flow=xtls-rprx-vision&fp=firefox&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&security=reality&sid=bda91e052efe830f&sni=ru4.fghy27.top&spx=%2F&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20146ms%20%7C%2045.5%20Mbps
+vless://38d9aa6b-3501-48d1-b9df-e5d69f8f77ca@185.231.245.143:12907?security=reality&sni=github.com&fp=firefox&pbk=j0jvQHmOBbDKYAAlFRB8qEmjzd3o_7ouFQXRmdrUSns&sid=e85f6bef#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20118ms%20%7C%2040.2%20Mbps
