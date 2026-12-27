@@ -3,5 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@139.100.220.24:443?security=tls&sni=peri.prosetka.site&type=ws&host=peri.prosetka.site&path=%2Fpleasework#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20128ms%20%7C%2050.2%20Mbps
-vless://7f99bae9-82c0-4bfd-beb9-05f3aa703cde@94.241.140.27:9446?flow=xtls-rprx-vision&security=reality&sni=moskva.taximaxim.ru&fp=firefox&pbk=fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8&sid=09a2b7070922e8e2#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20136ms%20%7C%2039.5%20Mbps
+vless://bae16667-5349-038f-be39-a13a04f142b2@185.11.246.219:443?flow=xtls-rprx-vision&security=reality&sni=ruw.moodweb.top&fp=firefox&pbk=JKipvBp0iHe9NV0_WXJLyxI6EOIaXTthQ5wrXvr07U0&sid=3d4e5f6a#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20127ms%20%7C%2046.8%20Mbps
