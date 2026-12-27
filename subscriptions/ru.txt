@@ -3,4 +3,7 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://bae16667-5349-038f-be39-a13a04f142b2@185.11.246.219:443?flow=xtls-rprx-vision&security=reality&sni=ruw.moodweb.top&fp=firefox&pbk=JKipvBp0iHe9NV0_WXJLyxI6EOIaXTthQ5wrXvr07U0&sid=3d4e5f6a#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20127ms%20%7C%2046.8%20Mbps
+vless://be47fdf5-4dc8-494d-9448-ff468ee985aa@160.5.216.223:443?security=tls&sni=ru.reddotcorp.org#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20101ms%20%7C%2069.8%20Mbps
+vless://010923c5-23c0-4125-a468-21a90a49b943@185.86.147.182:10081?flow=xtls-rprx-vision&security=reality&sni=185.86.147.182&fp=firefox&pbk=Sx6bJWPbDlwuMfKjcz-sUyJxZkuks4uLqqLa-1uyjH4#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20116ms%20%7C%2048.1%20Mbps
+vless://12eda903-8ca7-40a0-9eef-99339afec2f8@138.124.255.90:443?flow=xtls-rprx-vision&security=reality&sni=cdn.okko.tv&fp=firefox&pbk=yo4lSUn_5i7HCFBG6rszy8LZWCV_WuYuV_312M8tihk&sid=b006669e43ae5c1f#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20127ms%20%7C%2041.2%20Mbps
+vless://bae16667-5349-038f-be39-a13a04f142b2@185.11.246.219:443?flow=xtls-rprx-vision&security=reality&sni=ruw.moodweb.top&fp=firefox&pbk=JKipvBp0iHe9NV0_WXJLyxI6EOIaXTthQ5wrXvr07U0&sid=3d4e5f6a#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20138ms%20%7C%2052.0%20Mbps
