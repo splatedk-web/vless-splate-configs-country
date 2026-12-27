@@ -3,4 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://708ac540-7d10-4476-9cda-8c09535b937a@109.237.99.146:8488?flow=xtls-rprx-vision&security=reality&sni=ra12m.static-s3.org&fp=edge&pbk=jy674vgCO_Zs-y_nCZX0zbfjnyRXt8dWjYL6YzfJP0Y&sid=b06e04526c582835#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20106ms%20%7C%204.9%20Mbps
+vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@ru4.fghy27.top:443?flow=xtls-rprx-vision&fp=firefox&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&security=reality&sid=bda91e052efe830f&sni=ru4.fghy27.top&spx=%2F&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20124ms%20%7C%2011.5%20Mbps
