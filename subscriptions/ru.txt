@@ -3,7 +3,6 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://be47fdf5-4dc8-494d-9448-ff468ee985aa@160.5.216.223:443?security=tls&sni=ru.reddotcorp.org#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20101ms%20%7C%2069.8%20Mbps
-vless://010923c5-23c0-4125-a468-21a90a49b943@185.86.147.182:10081?flow=xtls-rprx-vision&security=reality&sni=185.86.147.182&fp=firefox&pbk=Sx6bJWPbDlwuMfKjcz-sUyJxZkuks4uLqqLa-1uyjH4#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20116ms%20%7C%2048.1%20Mbps
-vless://12eda903-8ca7-40a0-9eef-99339afec2f8@138.124.255.90:443?flow=xtls-rprx-vision&security=reality&sni=cdn.okko.tv&fp=firefox&pbk=yo4lSUn_5i7HCFBG6rszy8LZWCV_WuYuV_312M8tihk&sid=b006669e43ae5c1f#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20127ms%20%7C%2041.2%20Mbps
-vless://bae16667-5349-038f-be39-a13a04f142b2@185.11.246.219:443?flow=xtls-rprx-vision&security=reality&sni=ruw.moodweb.top&fp=firefox&pbk=JKipvBp0iHe9NV0_WXJLyxI6EOIaXTthQ5wrXvr07U0&sid=3d4e5f6a#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%234%20%7C%20138ms%20%7C%2052.0%20Mbps
+vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@176.108.250.31:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=176.108.250.31&pbk=1Isof-hWi0MmqjIFa9_K-en3E-jH22vQcAFz9b6WoQc&sid=61ec7701943fad57&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20110ms%20%7C%2066.8%20Mbps
+vless://708ac540-7d10-4476-9cda-8c09535b937a@109.237.99.146:8488?flow=xtls-rprx-vision&security=reality&sni=ra12m.static-s3.org&fp=edge&pbk=jy674vgCO_Zs-y_nCZX0zbfjnyRXt8dWjYL6YzfJP0Y&sid=b06e04526c582835#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20123ms%20%7C%203.3%20Mbps
+vless://44d5a68b-3d8c-4a64-9429-aea3a66adc22@ru4.fghy27.top:443?flow=xtls-rprx-vision&fp=firefox&pbk=RsQUf6qNqpqXxRC_7UQOv-asm6YNbdTmeeXV0jedahE&security=reality&sid=bda91e052efe830f&sni=ru4.fghy27.top&spx=%2F&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%233%20%7C%20124ms%20%7C%2013.2%20Mbps
