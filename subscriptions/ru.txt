@@ -3,5 +3,4 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://1544430b-d3c7-436c-9e94-49a4ff8e2ae0@45.9.14.2:443?encryption=none&type=grpc&security=reality&sni=mediajournal.videocreatorisell.online&pbk=jDhcI_pZC7V3pmhdYo5blMgrbNJ_GHfNLdpwmLMssiA&sid=707409ce009b4046&fp=firefox&serviceName=ru-split-test#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20118ms%20%7C%2038.4%20Mbps
-vless://1544430b-d3c7-436c-9e94-49a4ff8e2ae0@ru.myteresabest.online:443?encryption=none&type=grpc&security=reality&sni=ru.myteresabest.online&pbk=jDhcI_pZC7V3pmhdYo5blMgrbNJ_GHfNLdpwmLMssiA&sid=707409ce009b4046&fp=firefox&serviceName=ru-split-test#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%232%20%7C%20125ms%20%7C%2037.5%20Mbps
+vless://1aa2be12-9e2c-42f8-a68c-4285700cff79@217.12.37.185:443?flow=xtls-rprx-vision&security=reality&sni=cedarbrook.hobbybroken.com&fp=firefox&pbk=ag3qJGb9cRU6uLi7VA1w598QPKqjTn4rfPbdIl9vMX0&sid=1026df40194e8880#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%231%20%7C%20136ms%20%7C%2035.1%20Mbps
