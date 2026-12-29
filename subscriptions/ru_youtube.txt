@@ -3,8 +3,6 @@
 #profile-update-interval: 4
 #profile-web-page-url: https://spl-project.cyou
 #support-url: https://t.me/splatevpn
-vless://f4edcd5e-9ca9-414b-b0eb-6e2d954dff13@83.168.111.37:443?flow=xtls-rprx-vision&security=tls&sni=fishstore.northern-harbor.org&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%231%20%7C%20153ms%20%7C%2034.9%20Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%2313%20%7C%20157ms%20%7C%2056.5%20Mbps
-vless://65e817bd-d972-489d-865c-1a165dee79df@52.84.150.167:443?type=xhttp&security=tls&fp=chrome&sni=sh.zyrpaketsalam.online&path=%2Fapi%2Fsync%2Fv3&host=sh.zyrpaketsalam.online&mode=packet-up#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%231%20%7C%20165ms%20%7C%2045.9%20Mbps
-vless://3ab8a50d-1122-429f-a097-1b475dfe583e@108.138.32.94:443?type=xhttp&security=tls&sni=cf11.gedipo.cyou&fp=chrome&alpn=h3&host=cf11.gedipo.cyou&path=%2Fapi%2Fsync%2Fv3&mode=packet-up#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%2314%20%7C%20190ms%20%7C%2028.8%20Mbps
-vless://c20170b2-2c03-4855-a34e-53d75b2d55ca@31.76.91.182:443?security=tls&sni=alphadesk.luxe-self.co.uk&fp=firefox&type=ws&path=%2Fmedia%2Fws%2F#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%7C%20205ms%20%7C%2026.2%20Mbps
+vless://1c8bb9c8-1d53-46df-985f-9616ed58afbb@5.23.54.145:459?security=tls&sni=s13.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%7C%20124ms%20%7C%2025.5%20Mbps
+vless://99818737-0ead-4716-b1ca-f5108248ca53@80.74.29.68:8453?type=grpc&security=tls&encryption=none&sni=arma2ra.ru&fp=firefox&alpn=h2%2Chttp%2F1.1&serviceName=Arma2ra&mode=gun#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%232%20%7C%20134ms%20%7C%2030.5%20Mbps
+vless://fb77ae66-92aa-4127-b795-962cb724c7c0@136.234.36.242:443?security=tls&sni=probe39.aldercraft.top&alpn=http%2F1.1&fp=firefox&type=ws&host=probe39.aldercraft.top&path=%2Fapi%2Fprobe%2Fp39-de#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%235%20%7C%20200ms%20%7C%2038.6%20Mbps
